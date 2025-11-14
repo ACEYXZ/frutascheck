@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+form {
+  position: relative;
+  max-width: 400px;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input.erro {
+  border-color: red;
+}
+
+span.mensagem-erro {
+  color: red;
+  font-size: 0.9em;
+}
+
+#mensagem-sucesso {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 180, 0, 0.9);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  display: none;
+}

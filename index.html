@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validação com addEventListener</title>
+<link rel="stylesheet" href="style.css">
+<script src="index.js"></script>
+</head>
+<body>
+
+<form id="formulario">
+  <div id="mensagem-sucesso">Dados enviados com sucesso!</div>
+
+  <label for="nome">Nome:</label>
+  <input id="nome" name="nome">
+  <span class="mensagem-erro" id="erro-nome"></span>
+
+  <label for="email">Email:</label>
+  <input id="email" name="email">
+  <span class="mensagem-erro" id="erro-email"></span>
+
+  <button id="btnEnviar" type="submit" style="margin-top:15px;">Enviar</button>
+</form>
+
+</body>
+</html>
